@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "title": "Bug Report",
+    "description": "Unable to login to the system",
+    "priority": "low",
+    "user": "John Doe",
+    "status": "resolved"
+  }
+]
